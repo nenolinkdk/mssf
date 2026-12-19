@@ -44,7 +44,7 @@ O01 PDF/DOCX report; O02 CSV/XLSX value table; O03 JSON machine report; O04 quer
 Observed trends do not guarantee a compact equation. Compare defensible candidates, hold-out validation, sensitivity and residual checks. Report null findings. No invented confidence intervals or baseless percentages. Distinguish definition range, supported empirical range and intended deployment range.
 
 ## Separation
-Academic MSSF / optional desktop Research Studio / commercial Nenoseo SearchLab; future SkillLab and JobLab depend only on generic core abstractions.
+Academic MSSF / optional desktop Research Studio / commercial Nenoseo SearchLab; future domain-specific projects remain on separate branches and depend only on generic core abstractions.
 
 ## Open decisions
 Data acquisition providers and terms, consent/privacy, costs, power/sample strategy, relevance annotation, baseline selection, distribution/license and independent review are pending.

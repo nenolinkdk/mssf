@@ -28,7 +28,7 @@ MSSF is a research-oriented, provider-independent framework for analyzing inform
 - [SEO baseline comparison](docs/research/SEO_COMPARATOR.md)
 - [Test plan](docs/testing/TEST_PLAN.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Future SkillLab/JobLab side project](docs/side-projects/SKILLLAB_JOBLAB.md)
+- [Separate SkillLab/JobLab branch](https://github.com/nenolinkdk/mssf/tree/sideproject/skill-job-intelligence) (deferred; not in main scope)
 - [Working principles for Codex/Mistral Vibe](AGENTS.md)
 
 ## Initial experiment

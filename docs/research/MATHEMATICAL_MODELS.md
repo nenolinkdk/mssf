@@ -28,6 +28,3 @@ Distinguish mathematical domain, observed empirical support and practical deploy
 
 ## Trend confidence categories
 T0 no trend; T1 preliminary indication; T2 descriptive; T3 fitted; T4 independently validated; T5 replicated. Categories reflect evidence process, not automatic probability estimates. Models may be rejected or result 'insufficient data'.
-
-## Potential future SkillLab math
-Requirement coverage J=sum_i w_i min(c_i,r_i)/sum_i w_i r_i only if competence scales/weights are justified and essential requirements handled separately. Learning curve C(t)=C0+(Cmax-C0)(1-exp(-kt)) is a hypothesis, not a personal prediction.

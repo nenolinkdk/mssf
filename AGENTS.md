@@ -21,4 +21,4 @@ Read the master specification and ADRs before coding. Preserve modular boundarie
 - Do not claim academic validation before independent replication.
 
 ## Delivery policy
-Implement phased increments in docs/ROADMAP.md. Keep the future SkillLab/JobLab as an independent proposal, not part of v0.1 scope.
+Implement phased increments in docs/ROADMAP.md. Keep SkillLab/JobLab development on sideproject/skill-job-intelligence; do not merge domain-specific job functionality into main.
